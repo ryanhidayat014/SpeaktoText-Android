@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Speak to Text</string>
+    <string name="mulai_bicara">Mulai Bicara</string>
+    <string name="menghentikan">Hentikan</string>
+    <string name="izin_diperlukan">Izin mikrofon diperlukan</string>
+    <string name="hasil_keluaran">Hasil akan tampil di sini</string>
+    <string name="tingkat_keyakinan">Tingkat keyakinan: %1$d%%</string>
+</resources>

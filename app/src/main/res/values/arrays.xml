@@ -1,0 +1,10 @@
+<resources>
+    <string-array name="language_names">
+        <item>Indonesia</item>
+        <item>Inggris (US)</item>
+    </string-array>
+    <string-array name="language_codes">
+        <item>id-ID</item>
+        <item>en-US</item>
+    </string-array>
+</resources>
